@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double Exposure · Jessica Nguyen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=23">
+</head>
+<body class="ws-body">
+
+<header class="masthead">
+  <a class="masthead__name" href="index.html">Jessica Nguyen</a>
+  <a class="masthead__email" href="mailto:jjessicanguyen@gmail.com">jjessicanguyen@gmail.com</a>
+  <span class="masthead__loc">Melbourne, Australia</span>
+  <nav class="masthead__nav" aria-label="Sections">
+    <a href="index.html" data-return="contents">Index</a>
+    <a href="index.html" data-return="product">Product</a>
+  </nav>
+</header>
+
+<main class="ws ws--gallery">
+  <div class="ws-run">
+    <a class="ws-back" href="index.html" data-return="contents">← Contents</a>
+    <span>Photography / 03</span>
+  </div>
+
+  <header class="ws-head">
+    <h1 class="ws-title">Double Exposure</h1>
+  </header>
+
+  <!--
+    To add a photo: drop the file into images/double-exposure/ and add one line below, e.g.
+      <img src="images/double-exposure/my-photo.jpg" alt="Short description of the photo">
+    Portrait, landscape or square is detected automatically; no extra classes needed.
+  -->
+  <div class="dx-grid">
+    <img src="images/double-exposure/01-sunset.jpg" alt="Double exposure: sunset">
+    <img src="images/double-exposure/02-andrew.jpg" alt="Double exposure: Andrew">
+    <img src="images/double-exposure/03-jesstower.jpg" alt="Double exposure: Jess and tower">
+    <img src="images/double-exposure/04-phone.jpg" alt="Double exposure: phone">
+    <img src="images/double-exposure/05-seaofpeople.jpg" alt="Double exposure: sea of people">
+    <img src="images/double-exposure/06-share.jpg" alt="Double exposure: share">
+    <img src="images/double-exposure/07-lonely.jpg" alt="Double exposure: lonely">
+    <img src="images/double-exposure/08-pinkgirl.jpg" alt="Double exposure: girl in pink">
+    <img src="images/double-exposure/09-roofs.jpg" alt="Double exposure: rooftops">
+  </div>
+
+  <div class="ws-run ws-run--foot">
+    <a class="ws-back" href="index.html" data-return="contents">← Contents</a>
+    <span>Jessica Nguyen</span>
+  </div>
+</main>
+<script>
+  document.querySelectorAll('[data-return]').forEach((a) =>
+    a.addEventListener('click', () => sessionStorage.setItem('jn-return', a.dataset.return))
+  );
+
+</script>
+<script src="gallery.js?v=2"></script>
+</body>
+</html>

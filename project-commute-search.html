@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commute Search · Jessica Nguyen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body class="ws-body">
+
+<header class="masthead">
+  <a class="masthead__name" href="index.html">Jessica Nguyen</a>
+  <a class="masthead__email" href="mailto:jjessicanguyen@gmail.com">jjessicanguyen@gmail.com</a>
+  <span class="masthead__loc">Melbourne, Australia</span>
+  <nav class="masthead__nav" aria-label="Sections">
+    <a href="index.html" data-return="contents">Index</a>
+    <a href="index.html" data-return="product">Product</a>
+  </nav>
+</header>
+
+<main class="ws">
+  <div class="ws-run">
+    <a class="ws-back" href="index.html" data-return="product">← All projects</a>
+    <span>Product Design / 03</span>
+  </div>
+
+  <!-- Header -->
+  <header class="ws-head">
+    <h1 class="ws-title">Commute Search</h1>
+    <dl class="ws-meta">
+      <div><dt>Company</dt><dd>REA Group</dd></div>
+      <div><dt>Services</dt><dd>UX Design</dd><dd>Product Discovery</dd><dd>User Research</dd><dd>Interaction Design</dd><dd>Prototyping</dd></div>
+    </dl>
+  </header>
+
+  <div class="ws-hero">
+    <img class="ws-photo" src="images/commute-search-phone-poi.jpg?v=3" alt="Commute Search on a phone">
+    <p class="ws-vert">Commute Search · REA Group</p>
+  </div>
+
+  <!-- The Brief -->
+  <section class="ws-sec">
+    <div class="ws-sec__side">
+      <h2 class="ws-label">The Brief</h2>
+      <img class="ws-photo" src="images/commute-search-desktop-home.jpg?v=4" alt="Commute Search on the desktop home page">
+    </div>
+    <div class="ws-sec__body">
+      <div class="ws-item">
+        <h3>Overview</h3>
+        <p class="ws-lead">Finding a home is about more than just location.</p>
+        <p>When choosing where to live, consumers consider their daily commute, lifestyle and proximity to important places like work, schools and public transport.</p>
+        <p>However, REA's existing property search experience is primarily driven by suburbs and property attributes, making it difficult to explore homes based on these everyday needs.</p>
+      </div>
+      <div class="ws-item">
+        <h3>The Challenge</h3>
+        <p class="ws-lead">How might we help consumers find homes based on their lifestyle needs rather than suburb boundaries?</p>
+        <p>We wanted to explore how commute-based search could help consumers discover suitable properties based on travel time and proximity to places that matter to them, without needing to leave REA.</p>
+      </div>
+      <div class="ws-item">
+        <h3>Solution</h3>
+        <p class="ws-lead">Introducing a more flexible way to search for homes.</p>
+        <p>We explored a search experience that allows consumers to find properties based on a single point of interest, using either distance or travel time.</p>
+        <p>The approach builds on existing search behaviours while introducing a new way to discover properties beyond traditional suburb boundaries.</p>
+      </div>
+    </div>
+    <span class="ws-folio">02</span>
+  </section>
+
+  <!-- Design Process -->
+  <section class="ws-sec">
+    <div class="ws-sec__side">
+      <h2 class="ws-label">Design Process</h2>
+      <img class="ws-photo" src="images/commute-search-research-board.jpg?v=3" alt="Research board">
+    </div>
+    <div class="ws-sec__body">
+      <div class="ws-step">
+        <h3>1. Understanding the Search Landscape</h3>
+        <p class="ws-lead">Exploring how consumers search today.</p>
+        <p>I started by reviewing REA's existing search modes to understand how consumers currently discover properties and where commute-based search could fit.</p>
+        <p>I also explored how other property and mapping platforms support proximity and travel-time searches, looking at different entry points, interactions and search behaviours.</p>
+        <p>This helped identify opportunities to introduce commute-based search without disrupting the familiar search experience.</p>
+      </div>
+      <div class="ws-step">
+        <h3>2. Exploring Different Search Approaches</h3>
+        <p class="ws-lead">Finding the right entry point for commute search.</p>
+        <p>I explored how point of interest (POI) search could fit into the existing property search journey.</p>
+        <p>Rather than focusing on polished UI, the exploration tested different entry points, user flows, mental models and search logic, to understand how consumers might start a commute-based search and how naturally it could sit alongside existing search methods.</p>
+      </div>
+      <div class="ws-step">
+        <h3>3. Testing with Consumers</h3>
+        <p class="ws-lead">Understanding what feels intuitive and valuable.</p>
+        <p>We conducted qualitative research with five participants, testing three interactive POI search prototypes and three static map screens. The research explored:</p>
+        <ul class="ws-list">
+          <li>How consumers initiate a POI search.</li>
+          <li>How they interpret proximity and travel-time results.</li>
+          <li>Whether different search approaches feel intuitive.</li>
+          <li>How easily they understand POI, travel-time and suburb-based results.</li>
+          <li>The perceived value of searching around places that matter to them.</li>
+        </ul>
+        <h4>Key Research Findings</h4>
+        <ol class="ws-list ws-list--num">
+          <li><strong>POI search offers clear value.</strong> Consumers saw value in finding properties near important places, particularly when those locations shaped their daily routines.</li>
+          <li><strong>An explicit POI flow performed strongest.</strong> A dedicated POI search flow was the most intuitive of the approaches tested.</li>
+          <li><strong>Distance versus travel time depends on context.</strong> Some wanted to know how close a property was to a location, while others cared more about how long it would take to get there.</li>
+          <li><strong>Strong conceptual understanding.</strong> Participants generally understood POI search and could interpret the different search modes with minimal confusion.</li>
+        </ol>
+      </div>
+      <div class="ws-step">
+        <h3>4. Translating Insights into Design Principles</h3>
+        <p class="ws-lead">Supporting different needs without complicating search.</p>
+        <p>Research highlighted two important consumer mental models, and both needed to be considered in the experience:</p>
+        <ul class="ws-list">
+          <li><strong>Distance-led search.</strong> Finding homes within a certain distance of a location. "Show me homes within 3 km of my child's school."</li>
+          <li><strong>Time-led search.</strong> Caring about how long it takes to travel somewhere. "Show me homes within a 30-minute commute to work."</li>
+        </ul>
+        <h4>Key Design Considerations</h4>
+        <ul class="ws-list">
+          <li><strong>Preserve familiar search behaviours.</strong> Introduce new functionality without disrupting how existing consumers search.</li>
+          <li><strong>Design for mobile clarity.</strong> Keep interactions simple and easy to understand on smaller screens.</li>
+          <li><strong>Future-proof the experience.</strong> Avoid investing heavily in patterns that may become redundant as REA moves towards a broader unified search experience.</li>
+        </ul>
+      </div>
+      <div class="ws-step">
+        <h3>5. Balancing Consumer Needs with Technical Constraints</h3>
+        <p class="ws-lead">Designing for what we could realistically deliver.</p>
+        <p>As the concepts evolved, I worked with technical stakeholders to understand what was feasible within the existing search infrastructure. While the research revealed opportunities for more advanced capabilities, we needed to balance consumer value with technical limitations and the future search roadmap. This led us towards a more focused initial approach.</p>
+        <h4>What We Prioritised</h4>
+        <ul class="ws-list">
+          <li><strong>Single-POI search.</strong> Search around one important location at a time: suburbs (using their centroid), schools, train stations and addresses.</li>
+          <li><strong>Distance and travel-time search.</strong> Support both proximity-led and travel-conscious search behaviours.</li>
+          <li><strong>Minimal disruption to existing search.</strong> Keep the experience familiar for consumers who prefer suburb-based searching.</li>
+        </ul>
+        <h4>Why We Started Small</h4>
+        <ol class="ws-list ws-list--num">
+          <li><strong>Most relevant POI searches involved a single location.</strong> Single specific-POI searches accounted for approximately 2% of all prompts, compared with less than 1% for multi-POI searches.</li>
+          <li><strong>Existing search logic had limitations.</strong> The classic filters supported OR logic rather than AND logic, so an "Add" option could suggest combining locations, a capability that wasn't yet supported. We chose not to create misleading expectations.</li>
+          <li><strong>A broader search vision was underway.</strong> With unified search being explored, we avoided large changes that might quickly become redundant.</li>
+          <li><strong>We wanted to learn before expanding.</strong> Starting smaller let us deliver value earlier and gather evidence to inform future improvements.</li>
+        </ol>
+      </div>
+    </div>
+    <span class="ws-folio">03</span>
+  </section>
+
+  <img class="ws-photo" src="images/commute-search-four-phones-cutout.png?v=3" alt="Commute search flow across four phone screens">
+
+  <!-- Highlight 1 -->
+  <section class="ws-sec ws-sec--hl">
+    <h2 class="ws-label ws-label--sm">Designing for Two Search Mental Models</h2>
+    <p class="ws-statement">Research showed that proximity isn't always measured in kilometres. For some consumers, being close means living within a certain distance of a school or station. For others, it means reaching work within an acceptable commute time. The design considered how both mental models could be supported within a familiar property search experience.</p>
+  </section>
+
+  <img class="ws-photo" src="images/commute-search-desktop-filters.jpg?v=4" alt="Commute search filters on desktop">
+
+  <!-- Highlight 2 -->
+  <section class="ws-sec ws-sec--hl">
+    <h2 class="ws-label ws-label--sm">Simplifying the Experience to Make It Deliverable</h2>
+    <p class="ws-statement">Multi-location search would have added complexity to both the experience and the underlying search logic. We prioritised a single-POI approach that met meaningful consumer needs without disrupting existing search behaviours, establishing a foundation for commute-based search with room to expand.</p>
+  </section>
+
+  <div class="ws-grid ws-grid--2">
+    <img class="ws-photo" src="images/commute-search-search-chips.jpg?v=3" alt="Search chips">
+    <img class="ws-photo" src="images/commute-search-map-results.jpg?v=3" alt="Map results">
+  </div>
+
+  <!-- Results -->
+  <section class="ws-sec">
+    <div class="ws-sec__side">
+      <h2 class="ws-label">Results</h2>
+    </div>
+    <div class="ws-sec__body">
+      <div class="ws-item">
+        <h3>Outcome</h3>
+        <p class="ws-lead">A focused, research-informed direction for commute-based search.</p>
+        <p>Through research, design exploration and technical collaboration, we established an initial direction that:</p>
+        <ul class="ws-list">
+          <li><strong>Supports two consumer mental models,</strong> searching by distance or travel time.</li>
+          <li><strong>Prioritises single-location search,</strong> focusing on the most relevant use cases before introducing multi-POI functionality.</li>
+          <li><strong>Preserves familiar search behaviours,</strong> minimising disruption to existing consumers.</li>
+          <li><strong>Works within technical constraints,</strong> avoiding interactions that suggest unsupported search logic.</li>
+          <li><strong>Supports future evolution,</strong> creating opportunities to learn and expand alongside REA's broader search vision.</li>
+        </ul>
+      </div>
+      <div class="ws-item">
+        <h3>Reflection</h3>
+        <p class="ws-lead">The biggest design challenge wasn't adding more functionality. It was deciding what to leave out.</p>
+        <p>This project reinforced the importance of balancing consumer needs, technical feasibility and long-term product direction. Rather than designing the most comprehensive solution upfront, we focused on the smallest meaningful experience that could deliver value today while allowing the product to evolve.</p>
+      </div>
+    </div>
+    <span class="ws-folio">06</span>
+  </section>
+
+  <div class="ws-run ws-run--foot">
+    <a class="ws-back" href="index.html" data-return="product">← All projects</a>
+    <span>Jessica Nguyen</span>
+  </div>
+</main>
+<script>
+  document.querySelectorAll('[data-return]').forEach((a) =>
+    a.addEventListener('click', () => sessionStorage.setItem('jn-return', a.dataset.return))
+  );
+</script>
+</body>
+</html>
