@@ -778,3 +778,8 @@ body.is-opening .cover__front--image ~ .cover__back { opacity: 0; transition: op
 .dx-grid.is-justified { display: block; position: relative; }
 .dx-grid.is-justified img { position: absolute; }
 .ws--gallery .ws-head { grid-template-columns: 1fr; }
+
+/* Contact: closing section, same frame as the list sections */
+.pd-contact__links { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.pd-contact__links .prow__title { text-transform: none; text-decoration: none; }
+.pd-contact__links .prow__title:hover { text-decoration: underline; }
